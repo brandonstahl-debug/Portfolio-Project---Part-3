@@ -1,0 +1,159 @@
+
+
+@font-face {
+    font-family: "open-dyslexic";
+    src: url("../fonts/open-dyslexic.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Pixel Game";
+    src: url("../fonts/Pixel_Game.otf") format("opentype");
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+    border-top: 3px solid black;
+    border-bottom: 3px solid black;
+}
+
+.header a {
+    color: blue;
+    text-decoration: none;
+    padding: 1px 2px;
+    transition: 0.3s;
+    justify-content: center;
+  }
+
+  
+.header a:hover {
+    color: white;
+    background-color: blue;
+    border-radius: 5px;
+}
+
+
+.croped {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  clip-path: inset(20px 0 20px 0); 
+  
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+}
+
+.rounded {
+  border-radius: 200px;
+}
+
+.EZ_read {
+    font-family: "open-dyslexic";
+}
+
+.Pixel_Game {
+    font-family: "Pixel Game";
+}
+
+.padding_T_B {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.padding_R_L {
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+input, textarea {
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    padding: 8px;
+    width: 250px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.padding_T {
+    padding-top: 50px;
+}
+
+.form_backround {
+    background-color: #d3d3d3;
+}
+
+
+
+.center_Hor {
+  display: flex;
+  align-items: center; 
+}
+
+input {
+    clip-path: inset(0 0 0 0 round 30px 30px 30px 30px);
+}
+
+.container.box {
+  max-width: 90%;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+@media (max-width: 600px) {
+  .container.box {
+    max-width: 95%;
+    padding: 10px;
+  }
+
+  .gallery {
+    gap: 10px;
+  }
+}
+
+.fix_header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    color: blue;
+    text-decoration: none;
+    padding: 1px 2px;
+    z-index: 1000;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.body_P_T {
+        padding-top: 30px;
+}
+
+.nav {
+    width: 100%;
+}
